@@ -1,0 +1,383 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B14BC007-EED1-4C9B-AC77-92921B3A333D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BWNSLWDSurface</RootNamespace>
+    <AssemblyName>BWLWDSurface</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>LWDSurface.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BWDrillingMonitor.cs" />
+    <Compile Include="BWDrillingMonitorMessageBitmapDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWDrillingMonitorMessageBitmapDlg.Designer.cs">
+      <DependentUpon>BWDrillingMonitorMessageBitmapDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWLogPrint\BWGraphViewLog.cs" />
+    <Compile Include="BWLogPrint\BWLicenseInfoDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWLogPrint\BWLicenseInfoDlg.designer.cs">
+      <DependentUpon>BWLicenseInfoDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWLogPrint\BWLogConfigDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWLogPrint\BWLogConfigDlg.designer.cs">
+      <DependentUpon>BWLogConfigDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWLogPrint\BWLogPrint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWLogPrint\BWLogPrint.designer.cs">
+      <DependentUpon>BWLogPrint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWLogPrint\BWSavePrintImage.cs" />
+    <Compile Include="BWLWDSurface.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWLWDSurface.Designer.cs">
+      <DependentUpon>BWLWDSurface.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWMemoryProcessDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWMemoryProcessDlg.Designer.cs">
+      <DependentUpon>BWMemoryProcessDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWNewProjectDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWNewProjectDlg.designer.cs">
+      <DependentUpon>BWNewProjectDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWRealtime.cs" />
+    <Compile Include="BWRealtimeSetupDepthDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWRealtimeSetupDepthDlg.Designer.cs">
+      <DependentUpon>BWRealtimeSetupDepthDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWRealtimeSetupEncoderDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWRealtimeSetupEncoderDlg.Designer.cs">
+      <DependentUpon>BWRealtimeSetupEncoderDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWRealtimeSetupHookloadDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWRealtimeSetupHookloadDlg.Designer.cs">
+      <DependentUpon>BWRealtimeSetupHookloadDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWRealtimeSetupInitialDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWRealtimeSetupInitialDlg.Designer.cs">
+      <DependentUpon>BWRealtimeSetupInitialDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWRealtimeSetupStandPipeDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWRealtimeSetupStandPipeDlg.Designer.cs">
+      <DependentUpon>BWRealtimeSetupStandPipeDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWResistivityCalibrationDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWResistivityCalibrationDlg.Designer.cs">
+      <DependentUpon>BWResistivityCalibrationDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWSurveyDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWSurveyDlg.Designer.cs">
+      <DependentUpon>BWSurveyDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyStrings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MyStrings.resx</DependentUpon>
+    </Compile>
+    <Compile Include="MyStrings.zh-Hans.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MyStrings.zh-Hans.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resource.zh-Hans.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resource.zh-Hans.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="BWDrillingMonitorMessageBitmapDlg.resx">
+      <DependentUpon>BWDrillingMonitorMessageBitmapDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWLogPrint\BWLicenseInfoDlg.resx">
+      <DependentUpon>BWLicenseInfoDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWLogPrint\BWLogConfigDlg.resx">
+      <DependentUpon>BWLogConfigDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWLogPrint\BWLogPrint.resx">
+      <DependentUpon>BWLogPrint.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWLWDSurface.resx">
+      <DependentUpon>BWLWDSurface.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWLWDSurface.zh-Hans.resx">
+      <DependentUpon>BWLWDSurface.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWMemoryProcessDlg.resx">
+      <DependentUpon>BWMemoryProcessDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWMemoryProcessDlg.zh-Hans.resx">
+      <DependentUpon>BWMemoryProcessDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWNewProjectDlg.resx">
+      <DependentUpon>BWNewProjectDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWNewProjectDlg.zh-Hans.resx">
+      <DependentUpon>BWNewProjectDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWRealtimeSetupDepthDlg.resx">
+      <DependentUpon>BWRealtimeSetupDepthDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWRealtimeSetupDepthDlg.zh-Hans.resx">
+      <DependentUpon>BWRealtimeSetupDepthDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWRealtimeSetupEncoderDlg.resx">
+      <DependentUpon>BWRealtimeSetupEncoderDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWRealtimeSetupEncoderDlg.zh-Hans.resx">
+      <DependentUpon>BWRealtimeSetupEncoderDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWRealtimeSetupHookloadDlg.resx">
+      <DependentUpon>BWRealtimeSetupHookloadDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWRealtimeSetupHookloadDlg.zh-Hans.resx">
+      <DependentUpon>BWRealtimeSetupHookloadDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWRealtimeSetupInitialDlg.resx">
+      <DependentUpon>BWRealtimeSetupInitialDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWRealtimeSetupInitialDlg.zh-Hans.resx">
+      <DependentUpon>BWRealtimeSetupInitialDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWRealtimeSetupStandPipeDlg.resx">
+      <DependentUpon>BWRealtimeSetupStandPipeDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWRealtimeSetupStandPipeDlg.zh-Hans.resx">
+      <DependentUpon>BWRealtimeSetupStandPipeDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWResistivityCalibrationDlg.resx">
+      <DependentUpon>BWResistivityCalibrationDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWResistivityCalibrationDlg.zh-Hans.resx">
+      <DependentUpon>BWResistivityCalibrationDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWSurveyDlg.resx">
+      <DependentUpon>BWSurveyDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BWSurveyDlg.zh-Hans.resx">
+      <DependentUpon>BWSurveyDlg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyStrings.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>MyStrings.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyStrings.zh-Hans.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>MyStrings.zh-Hans.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Properties\Resource.zh-Hans.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resource.zh-Hans.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\BWShared\BWDataset\BWDataset.csproj">
+      <Project>{95F0D8C7-7F2C-4AE5-8275-17C0DC650094}</Project>
+      <Name>BWDataset</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BWShared\BWDB\BWDB.csproj">
+      <Project>{61382401-6F48-448C-AF7C-946B9E75D243}</Project>
+      <Name>BWDB</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BWShared\BWDecodeSettings\BWDecodeSettings.csproj">
+      <Project>{C5A8F532-9FE6-4843-B071-077D99F8641C}</Project>
+      <Name>BWDecodeSettings</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BWShared\BWLwdData\BWLWDData.csproj">
+      <Project>{F9B49F85-03EC-4289-96F0-505762FBD724}</Project>
+      <Name>BWLWDData</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BWShared\BWRtTables\BWRtTables.csproj">
+      <Project>{642877AD-4A01-4A88-9090-A70216FC2137}</Project>
+      <Name>BWRtTables</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BWShared\BWUtility\BWUtility.csproj">
+      <Project>{045A4FD1-7C7A-4A7A-9A5B-80075237EE0B}</Project>
+      <Name>BWUtility</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BWShared\BWXYPlot\BWXYPlot.csproj">
+      <Project>{DBA89604-9546-4BFB-BFFF-5768DD0D715F}</Project>
+      <Name>BWXYPlot</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BWShared\XYPlot\XYPlot.csproj">
+      <Project>{4148B757-3FE8-4D05-9328-183B696484DB}</Project>
+      <Name>XYPlot</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BWGraphView\BWGraphView.csproj">
+      <Project>{496A688C-4183-4F6C-B529-0F575ECCCCEE}</Project>
+      <Name>BWGraphView</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BWMPTDecode\BWMPTDecode.csproj">
+      <Project>{E2D0DD89-1648-4413-B38C-E1CD3365FE77}</Project>
+      <Name>BWMPTDecode</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BWProject\BWProject.csproj">
+      <Project>{882A0F38-51C6-4575-87ED-3C80E6716962}</Project>
+      <Name>BWProject</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BWLogPrint\GWDC.jpg" />
+    <Content Include="BWLogPrint\Logo.jpg" />
+    <Content Include="ip_checkmark.ico" />
+    <Content Include="ip_cross.ico" />
+    <Content Include="lan_port_checkmark.ico" />
+    <Content Include="lan_port_cross.ico" />
+    <Content Include="LWDSurface.ico" />
+    <None Include="Resources\lan_port_cross.ico" />
+    <None Include="Resources\ip_cross.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

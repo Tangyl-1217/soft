@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="String_Bit_MD_can_not_be_larger_than_MD" xml:space="preserve">
+    <value>Bit MD can not be larger than MD!</value>
+  </data>
+  <data name="String_Closing_Realtime" xml:space="preserve">
+    <value>Closing Realtime</value>
+  </data>
+  <data name="String_Company_Name" xml:space="preserve">
+    <value>Company Name</value>
+  </data>
+  <data name="String_Continue" xml:space="preserve">
+    <value>Continue</value>
+  </data>
+  <data name="String_Create_new_directory" xml:space="preserve">
+    <value>The project directory doesn't exist! Do you want to create the directory?</value>
+  </data>
+  <data name="String_Directory_Doesnot_Exist" xml:space="preserve">
+    <value>Directory Doesn't Exist</value>
+  </data>
+  <data name="String_Do_you_want_to_close_Realtime_process" xml:space="preserve">
+    <value>Do you want to close Realtime process?</value>
+  </data>
+  <data name="String_Exit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="String_Fail_to_create_new_directory" xml:space="preserve">
+    <value>Fail to create new directory</value>
+  </data>
+  <data name="String_Fail_to_read_raw_data_file" xml:space="preserve">
+    <value>Fail to read raw data file!</value>
+  </data>
+  <data name="String_In_Slip" xml:space="preserve">
+    <value>In Slip</value>
+  </data>
+  <data name="String_Low_value_should_be_less_than_high_value" xml:space="preserve">
+    <value>Low value should be less than high value!</value>
+  </data>
+  <data name="String_Low_volts_should_be_less_than_high_volts" xml:space="preserve">
+    <value>Low volts should be less than high volts!</value>
+  </data>
+  <data name="String_MainWindow_Title" xml:space="preserve">
+    <value>GWDC LWD Data Acquisition</value>
+  </data>
+  <data name="String_Not_In_Slip" xml:space="preserve">
+    <value>Not In Slip</value>
+  </data>
+  <data name="String_No_time_depth_conversion_information" xml:space="preserve">
+    <value>No time - depth conversion information!</value>
+  </data>
+  <data name="String_Overwrite_existing_project" xml:space="preserve">
+    <value>Overwrite existing project?</value>
+  </data>
+  <data name="String_Overwrite_the_existing_project" xml:space="preserve">
+    <value>Project exists, overwrite the existing project?</value>
+  </data>
+  <data name="String_Pause" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="String_Pause_receiving_data" xml:space="preserve">
+    <value>Pause receiving data</value>
+  </data>
+  <data name="String_Pause_sending_data" xml:space="preserve">
+    <value>Pause sending data</value>
+  </data>
+  <data name="String_Please_select_a_message" xml:space="preserve">
+    <value>Please select a message！</value>
+  </data>
+  <data name="String_Please_select_data_to_process" xml:space="preserve">
+    <value>Please select data to process!</value>
+  </data>
+  <data name="String_Product_Last_Write_Time" xml:space="preserve">
+    <value>Product Last Write Time</value>
+  </data>
+  <data name="String_Product_Name" xml:space="preserve">
+    <value>Product Name</value>
+  </data>
+  <data name="String_Product_Version" xml:space="preserve">
+    <value>Product Version</value>
+  </data>
+  <data name="String_Pulse_Height" xml:space="preserve">
+    <value>Pulse Height</value>
+  </data>
+  <data name="String_Pump_Off" xml:space="preserve">
+    <value>Pump Off</value>
+  </data>
+  <data name="String_Pump_On" xml:space="preserve">
+    <value>Pump On</value>
+  </data>
+  <data name="String_Raw_data_file_doesnt_exist" xml:space="preserve">
+    <value>Raw data file doesn't exist!</value>
+  </data>
+  <data name="String_Restart" xml:space="preserve">
+    <value>Restart</value>
+  </data>
+  <data name="String_Save_current_project" xml:space="preserve">
+    <value>Save current project?</value>
+  </data>
+  <data name="String_Save_Project" xml:space="preserve">
+    <value>Save Project</value>
+  </data>
+  <data name="String_Save_project2" xml:space="preserve">
+    <value>Save project</value>
+  </data>
+  <data name="String_Start" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="String_Start_receiving_data" xml:space="preserve">
+    <value>Start receiving data</value>
+  </data>
+  <data name="String_Start_sending_data" xml:space="preserve">
+    <value>Start sending data</value>
+  </data>
+  <data name="String_Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="String_Stop_receiving_data" xml:space="preserve">
+    <value>Stop receiving data</value>
+  </data>
+  <data name="String_Stop_sending_data" xml:space="preserve">
+    <value>Stop sending data</value>
+  </data>
+  <data name="String_Table_should_have_at_least_two_rows" xml:space="preserve">
+    <value>Table should have at least two rows!</value>
+  </data>
+  <data name="String_Threshold_value_should_be_between_low_and_high_values" xml:space="preserve">
+    <value>Threshold value should be between low and high values!</value>
+  </data>
+  <data name="String_Are_you_sure_its_correct" xml:space="preserve">
+    <value>Are you sure it's correct?</value>
+  </data>
+  <data name="String_Survey_list_can_not_be_empty" xml:space="preserve">
+    <value>Survey list can not be empty!</value>
+  </data>
+  <data name="String_The_tie_in_Tvd_you_entered_is_less_than_the_first_MD" xml:space="preserve">
+    <value>The tie in Tvd you entered is less than the first MD,</value>
+  </data>
+  <data name="String_Tie_in_Tvd_is_usually_equal_to_the_first_MD" xml:space="preserve">
+    <value>Tie in Tvd is usually equal to the first MD.</value>
+  </data>
+  <data name="String_Warning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="String_Beyond_max_value_allow_CH" xml:space="preserve">
+    <value>please input less then 24 Chinese Character</value>
+  </data>
+  <data name="String_Beyond_max_value_allow_En" xml:space="preserve">
+    <value>please input less then 168  Character,Chinese is not allowed</value>
+  </data>
+  <data name="String_The_MD_must_be_strictly_increasing" xml:space="preserve">
+    <value>The MD must be strictly increasing</value>
+  </data>
+  <data name="String_The_Tvd_must_be_strictly_increasing" xml:space="preserve">
+    <value>The Tvd must be strictly increasing</value>
+  </data>
+  <data name="String_Project_data_is_being_saved" xml:space="preserve">
+    <value>Project data is being saved,please wait......</value>
+  </data>
+  <data name="String_Data_is_saved_successfully" xml:space="preserve">
+    <value>Data is saved successfully !</value>
+  </data>
+</root>

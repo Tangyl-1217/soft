@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{882A0F38-51C6-4575-87ED-3C80E6716962}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BWNSProject</RootNamespace>
+    <AssemblyName>BWSurfaceProject</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BWProject.cs" />
+    <Compile Include="BWProjectSettingsDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BWProjectSettingsDlg.Designer.cs">
+      <DependentUpon>BWProjectSettingsDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BWSurfaceCommunication.cs" />
+    <Compile Include="icsNeoClass.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="BWProjectSettingsDlg.resx">
+      <DependentUpon>BWProjectSettingsDlg.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\BWShared\BWDataset\BWDataset.csproj">
+      <Project>{95F0D8C7-7F2C-4AE5-8275-17C0DC650094}</Project>
+      <Name>BWDataset</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BWShared\BWDB\BWDB.csproj">
+      <Project>{61382401-6F48-448C-AF7C-946B9E75D243}</Project>
+      <Name>BWDB</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BWShared\BWDecodeSettings\BWDecodeSettings.csproj">
+      <Project>{C5A8F532-9FE6-4843-B071-077D99F8641C}</Project>
+      <Name>BWDecodeSettings</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BWShared\BWUtility\BWUtility.csproj">
+      <Project>{045A4FD1-7C7A-4A7A-9A5B-80075237EE0B}</Project>
+      <Name>BWUtility</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

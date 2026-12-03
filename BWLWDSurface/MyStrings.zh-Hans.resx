@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="String_Bit_MD_can_not_be_larger_than_MD" xml:space="preserve">
+    <value>钻深不能大于井深！</value>
+  </data>
+  <data name="String_Closing_Realtime" xml:space="preserve">
+    <value>关闭实时系统</value>
+  </data>
+  <data name="String_Company_Name" xml:space="preserve">
+    <value>公司</value>
+  </data>
+  <data name="String_Continue" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="String_Create_new_directory" xml:space="preserve">
+    <value>项目文件夹不存在！ 要不要创建该文件夹？</value>
+  </data>
+  <data name="String_Directory_Doesnot_Exist" xml:space="preserve">
+    <value>文件夹不存在</value>
+  </data>
+  <data name="String_Do_you_want_to_close_Realtime_process" xml:space="preserve">
+    <value>你是否确定要关闭实时系统？</value>
+  </data>
+  <data name="String_Exit" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="String_Fail_to_create_new_directory" xml:space="preserve">
+    <value>不能创建该文件夹</value>
+  </data>
+  <data name="String_Fail_to_read_raw_data_file" xml:space="preserve">
+    <value>读取原始数据文件没成功！</value>
+  </data>
+  <data name="String_In_Slip" xml:space="preserve">
+    <value>坐卡</value>
+  </data>
+  <data name="String_Low_value_should_be_less_than_high_value" xml:space="preserve">
+    <value>低值应该小于高值！</value>
+  </data>
+  <data name="String_Low_volts_should_be_less_than_high_volts" xml:space="preserve">
+    <value>低电压应该小于高电压！</value>
+  </data>
+  <data name="String_MainWindow_Title" xml:space="preserve">
+    <value>长城钻探随钻地面数据采集系统</value>
+  </data>
+  <data name="String_Not_In_Slip" xml:space="preserve">
+    <value>离卡</value>
+  </data>
+  <data name="String_No_time_depth_conversion_information" xml:space="preserve">
+    <value>没有时间深度曲线！</value>
+  </data>
+  <data name="String_Overwrite_existing_project" xml:space="preserve">
+    <value>覆盖已有项目？</value>
+  </data>
+  <data name="String_Overwrite_the_existing_project" xml:space="preserve">
+    <value>项目已存在，是否覆盖？</value>
+  </data>
+  <data name="String_Pause" xml:space="preserve">
+    <value>暂停</value>
+  </data>
+  <data name="String_Pause_receiving_data" xml:space="preserve">
+    <value>暂停收数</value>
+  </data>
+  <data name="String_Pause_sending_data" xml:space="preserve">
+    <value>暂停发数</value>
+  </data>
+  <data name="String_Please_select_a_message" xml:space="preserve">
+    <value>请选一个指令！</value>
+  </data>
+  <data name="String_Please_select_data_to_process" xml:space="preserve">
+    <value>请选一组数据！</value>
+  </data>
+  <data name="String_Product_Last_Write_Time" xml:space="preserve">
+    <value>软件更新时间</value>
+  </data>
+  <data name="String_Product_Name" xml:space="preserve">
+    <value>软件</value>
+  </data>
+  <data name="String_Product_Version" xml:space="preserve">
+    <value>软件版本</value>
+  </data>
+  <data name="String_Pulse_Height" xml:space="preserve">
+    <value>波高</value>
+  </data>
+  <data name="String_Pump_Off" xml:space="preserve">
+    <value>关泵</value>
+  </data>
+  <data name="String_Pump_On" xml:space="preserve">
+    <value>开泵</value>
+  </data>
+  <data name="String_Raw_data_file_doesnt_exist" xml:space="preserve">
+    <value>原始数据文件不存在！</value>
+  </data>
+  <data name="String_Restart" xml:space="preserve">
+    <value>重新开始</value>
+  </data>
+  <data name="String_Save_current_project" xml:space="preserve">
+    <value>保存当前项目？</value>
+  </data>
+  <data name="String_Save_Project" xml:space="preserve">
+    <value>保存项目</value>
+  </data>
+  <data name="String_Save_project2" xml:space="preserve">
+    <value>保存项目</value>
+  </data>
+  <data name="String_Start" xml:space="preserve">
+    <value>开始</value>
+  </data>
+  <data name="String_Start_receiving_data" xml:space="preserve">
+    <value>开始收数</value>
+  </data>
+  <data name="String_Start_sending_data" xml:space="preserve">
+    <value>开始发数</value>
+  </data>
+  <data name="String_Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="String_Stop_receiving_data" xml:space="preserve">
+    <value>停止收数</value>
+  </data>
+  <data name="String_Stop_sending_data" xml:space="preserve">
+    <value>停止发数</value>
+  </data>
+  <data name="String_Table_should_have_at_least_two_rows" xml:space="preserve">
+    <value>表格至少要有两行</value>
+  </data>
+  <data name="String_Threshold_value_should_be_between_low_and_high_values" xml:space="preserve">
+    <value>门限值应该在低值和高值之间！</value>
+  </data>
+  <data name="String_Are_you_sure_its_correct" xml:space="preserve">
+    <value>你确定吗？</value>
+  </data>
+  <data name="String_Survey_list_can_not_be_empty" xml:space="preserve">
+    <value>测斜表不能是空的！</value>
+  </data>
+  <data name="String_The_tie_in_Tvd_you_entered_is_less_than_the_first_MD" xml:space="preserve">
+    <value>你输入的接入点的垂深小于测斜表中的第一个测深。</value>
+  </data>
+  <data name="String_Tie_in_Tvd_is_usually_equal_to_the_first_MD" xml:space="preserve">
+    <value>接入点的垂深通常等于测斜表中的第一个测深。</value>
+  </data>
+  <data name="String_Warning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="String_The_MD_must_be_strictly_increasing" xml:space="preserve">
+    <value>测深应该严格递增！</value>
+  </data>
+  <data name="String_The_Tvd_must_be_strictly_increasing" xml:space="preserve">
+    <value>垂深应该严格递增！</value>
+  </data>
+  <data name="String_Beyond_max_value_allow_CH" xml:space="preserve">
+    <value>最多允许输入24个汉字</value>
+  </data>
+  <data name="String_Beyond_max_value_allow_En" xml:space="preserve">
+    <value>最多输入168个英文字符,不能输入汉字</value>
+  </data>
+  <data name="String_Project_data_is_being_saved" xml:space="preserve">
+    <value>正在保存项目数据，请稍后......</value>
+  </data>
+  <data name="String_Data_is_saved_successfully" xml:space="preserve">
+    <value>数据保存成功！</value>
+  </data>
+</root>
